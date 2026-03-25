@@ -1,9 +1,13 @@
 [project]
+authors = [
+    { name = "Sint Lwin Htoo", email = "sintlwinhtoo.slh@gmail.com" },
+]
 name = "hdr-uk-test"
 version = "0.1.0"
-description = "Add your description here"
+description = "HDR UK Test for Junior Full Stack Software Engineer Position."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "fastapi[standard]>=0.135.2",
     "ruff>=0.15.7",
 ]
